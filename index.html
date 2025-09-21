@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flatadango</title>
+    <!-- Keep it simple and readable -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Flatadango</h1>
+      <p class="subtitle">Buy tickets for movies at Flatiron Movie Theater</p>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <h2 class="sidebar-title">Films</h2>
+        <!-- We'll populate this list with JS -->
+        <ul id="films" class="film-list"></ul>
+      </aside>
+
+      <main class="details">
+        <!-- Movie details panel -->
+        <section id="movie-details" class="movie-details">
+          <!-- Poster image -->
+          <img id="poster" alt="Movie Poster" class="poster" />
+
+          <!-- Basic info -->
+          <div class="info">
+            <h2 id="title">Select a movie</h2>
+            <p><strong>Runtime:</strong> <span id="runtime">-</span> mins</p>
+            <p><strong>Showtime:</strong> <span id="showtime">-</span></p>
+            <p>
+              <strong>Available Tickets:</strong>
+              <span id="available-tickets">-</span>
+            </p>
+          </div>
+
+          <!-- Description -->
+          <p id="description" class="description">Choose a film from the left to see details.</p>
+
+          <!-- Actions -->
+          <div class="actions">
+            <!-- Button is disabled until a movie is loaded -->
+            <button id="buy-ticket" class="btn primary" disabled>Buy Ticket</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Keep script at the end and defer execution -->
+    <script src="script.js" defer></script>
+  </body>
+  </html>
